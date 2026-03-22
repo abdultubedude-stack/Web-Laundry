@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "QkxB9kcaz7PVtLIC3",
+            });
+        })();
+    </script>
+
+
+    <title>Assigment-4</title>
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <div class="logo">Laundry</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#about-us">About us</a></li>
+            <li><a href="#contact-us">Contact us</a></li>
+        </ul>
+
+
+        <div class="user">User Name</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Revitalize Your Clothes with Expert <span>Laundry Services!</span></h1>
+            <p>From Premium dry cleaning to swift wash and fold, We deliver care and convenience. Schedule a pickup
+                today!</p>
+            <button class="btn-hero" onclick="scrollToBooking()">Book a service today!</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="./Home.jpg" alt="Laundry Machine">
+        </div>
+    </header>
+
+    <section class="achievement-bar">
+        <h2>Our Achievements</h2>
+        <div class="stat"><strong>15+</strong>
+            <p>Laundry Services</p>
+        </div>
+        <div class="stat"><strong>240+</strong>
+            <p>Happy Customers</p>
+        </div>
+        <div class="stat"><strong>2+ years</strong>
+            <p>Experience</p>1
+        </div>
+    </section>
+
+    <section id="services" class="booking-section">
+        <div class="booking-container">
+            <div class="services-list">
+                <h3>Our services</h3>
+                <p>Click On The Add To Cart Button To Add The Services To Your Cart</p>
+
+                <div class="service-item">
+                    <span>Dry Cleaning - ₹200.00</span>
+                    <div class="item-btns">
+                        <button class="remove-btn" onclick="removeItem('Dry Cleaning', 200)">Remove Item</button>
+                        <button class="add-btn" onclick="addItem('Dry Cleaning', 200)">Add Item</button>
+                    </div>
+                </div>
+
+
+                <div class="service-item">
+                    <span>Ironing - ₹30.00</span>
+                    <div class="item-btns">
+                        <button class="remove-btn" onclick="removeItem('Ironing', 30)">Remove Item</button>
+                        <button class="add-btn" onclick="addItem('Ironing', 30)">Add Item</button>
+                    </div>
+                </div>
+
+
+                <div class="service-item">
+                    <span>Wash & Fold - ₹100.00</span>
+                    <div class="item-btns">
+                        <button class="remove-btn" onclick="removeItem('Wash & Fold', 100)">Remove Item</button>
+                        <button class="add-btn" onclick="addItem('Wash & Fold', 100)">Add Item</button>
+                    </div>
+                </div>
+
+                
+
+                <p class="cart-info">ⓘ Add the items to the cart and book now</p>
+
+            </div>
+
+            <div class="booking-side">
+                <div class="cart-display">
+                    <h4>Added Item</h4>
+                    <ul id="cart-list"></ul>
+                    <hr>
+                    <P>Total Amount: <strong>₹<span id="total-price">0</span></strong></P>
+                </div>
+
+                <div class="booking-form">
+                    <h4>Book Now</h4>
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <br />
+                    <input type="email" id="email" placeholder="Email">
+                    <br />
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                    <br />
+                    <button class="book-now-btn" onclick="sendBooking()">Book now</button>
+                    <p id="success-msg" style="display: none; color: rgb(47, 211, 6); margin-top: 10px;">Thank you for
+                        Booking the service We Will get back to you soon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="quality-section">
+        <div class="quality-cart">⚙<strong>Premium Services</strong></div>
+        <div class="quality-cart">🎧<strong>Quick Support</strong></div>
+        <div class="quality-cart">🚗<strong>Hassle Free Delivery</strong></div>
+        <div class="quality-cart">💰<strong>Affordable Prices</strong></div>
+    </section>
+
+    <section class="newsletter">
+        <h3>Subscribe to our newsletter</h3>
+        <div class=" news-input">
+            <input type="text" placeholder="Full name">
+            <input type="email" placeholder="Email">
+            <button>Subscribe</button>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>Logo</h3>
+                <p>About Us: Leading laundry Service provider since 2024</p>
+            </div>
+
+            <div>
+                <h4>Importent Links</h4>
+                <ul>
+                    <li>FAQs</li>
+                    <li>Privicy Policy</li>
+                    <li>Terms</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <P>@mailUS.com</P>
+                <P>+91 9994445555</P>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+                <P>FB | IG | TW | YT</P>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
