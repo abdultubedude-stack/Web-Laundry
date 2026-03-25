@@ -45,9 +45,7 @@ function sendBooking() {
        
         const orderDetails = cart.map(item => `${item.name} (₹${item.price})`).join(", ");
 
-        // EmailJS call (Comment hata kar use karein)
-        /*
-        emailjs.send("YOUR_SERVICE_ID", "template_js7edsi", {
+        emailjs.send("service_9rif5ml", "template_vb5vm17", {
             user_name: name,
             user_email: email,
             user_phone: phone,
@@ -56,7 +54,7 @@ function sendBooking() {
         }).then(() => {
             document.getElementById('success-msg').style.display = 'block';
         });
-        */
+
         
         document.getElementById('success-msg').style.display = 'block';
     } else {
